@@ -1,4 +1,4 @@
-package com.backend.parkinglot;
+package com.backend.parkinglot.entity;
 
 import com.backend.parkinglot.enums.GateType;
 

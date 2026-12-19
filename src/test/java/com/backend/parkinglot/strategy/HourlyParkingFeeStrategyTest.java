@@ -1,7 +1,10 @@
-package com.backend.parkinglot;
+package com.backend.parkinglot.strategy;
 
 import com.backend.parkinglot.entity.Bike;
 import com.backend.parkinglot.entity.Car;
+import com.backend.parkinglot.entity.ParkingFee;
+import com.backend.parkinglot.entity.ParkingSpot;
+import com.backend.parkinglot.entity.Ticket;
 import com.backend.parkinglot.enums.SpotType;
 import com.backend.parkinglot.enums.VehicleType;
 import com.backend.testing.TestCase;

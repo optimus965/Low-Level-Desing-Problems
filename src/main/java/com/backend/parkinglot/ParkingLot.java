@@ -1,7 +1,15 @@
 package com.backend.parkinglot;
 
+import com.backend.parkinglot.entity.Gate;
+import com.backend.parkinglot.entity.ParkingFee;
+import com.backend.parkinglot.entity.ParkingFloor;
+import com.backend.parkinglot.entity.ParkingReceipt;
+import com.backend.parkinglot.entity.ParkingSpot;
+import com.backend.parkinglot.entity.Ticket;
 import com.backend.parkinglot.entity.Vehicle;
 import com.backend.parkinglot.enums.GateType;
+import com.backend.parkinglot.strategy.ParkingFeeStrategy;
+import com.backend.parkinglot.strategy.ParkingStrategy;
 
 import java.time.Clock;
 import java.time.Instant;

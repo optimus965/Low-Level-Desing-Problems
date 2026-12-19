@@ -1,5 +1,7 @@
-package com.backend.parkinglot;
+package com.backend.parkinglot.strategy;
 
+import com.backend.parkinglot.entity.ParkingFee;
+import com.backend.parkinglot.entity.Ticket;
 import com.backend.parkinglot.enums.VehicleType;
 
 import java.math.BigDecimal;

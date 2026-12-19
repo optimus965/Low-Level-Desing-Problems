@@ -1,6 +1,4 @@
-package com.backend.parkinglot;
-
-import com.backend.parkinglot.entity.Vehicle;
+package com.backend.parkinglot.entity;
 
 import java.util.List;
 import java.util.Objects;

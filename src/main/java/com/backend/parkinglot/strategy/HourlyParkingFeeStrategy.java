@@ -1,4 +1,7 @@
-package com.backend.parkinglot;
+package com.backend.parkinglot.strategy;
+
+import com.backend.parkinglot.entity.ParkingFee;
+import com.backend.parkinglot.entity.Ticket;
 
 import java.math.BigDecimal;
 import java.time.Duration;

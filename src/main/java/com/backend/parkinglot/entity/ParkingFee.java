@@ -1,4 +1,4 @@
-package com.backend.parkinglot;
+package com.backend.parkinglot.entity;
 
 import java.math.BigDecimal;
 import java.util.Currency;

@@ -1,9 +1,6 @@
-package com.backend.parkinglot;
+package com.backend.parkinglot.entity;
 
-import com.backend.parkinglot.entity.Bike;
-import com.backend.parkinglot.entity.Vehicle;
 import com.backend.parkinglot.enums.SpotType;
-import com.backend.parkinglot.enums.VehicleType;
 
 import java.util.Objects;
 import java.util.concurrent.locks.ReentrantLock;
@@ -19,7 +16,7 @@ public class ParkingSpot {
     private final ReentrantLock lock = new ReentrantLock();
 
     /** Runs a spot-specific state transition while assignment and removal are excluded. */
-    <T> T withLock(Supplier<T> operation) {
+    public <T> T withLock(Supplier<T> operation) {
         lock.lock();
         try {
             return operation.get();

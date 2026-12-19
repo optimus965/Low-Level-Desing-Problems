@@ -1,5 +1,7 @@
-package com.backend.parkinglot;
+package com.backend.parkinglot.strategy;
 
+import com.backend.parkinglot.entity.ParkingFloor;
+import com.backend.parkinglot.entity.ParkingSpot;
 import com.backend.parkinglot.entity.Vehicle;
 import com.backend.parkinglot.enums.SpotType;
 
